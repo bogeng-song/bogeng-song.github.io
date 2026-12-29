@@ -10,7 +10,9 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <!-- Chinese serif: only the characters used on this page -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500&text=%E5%AE%8B%E4%BC%AF%E8%80%95&display=swap" rel="stylesheet">
 
     <!-- Icons -->
     <script src="https://use.fontawesome.com/baff6f55f5.js"></script>
@@ -43,13 +45,23 @@
       </div>
     </nav>
 
-    <main>
-      <h1 style="font-size:2rem;margin-bottom:.4rem;">Research</h1>
-      <p class="muted" style="margin-bottom:2.4rem;">
-        Names in <strong>bold</strong> are mine; <span class="small">&dagger;</span> denotes equal contribution.
-        See <a href="https://scholar.google.com/citations?user=7Sex-LYAAAAJ&hl=en">Google Scholar</a> for the full list.
-      </p>
+    <!-- ======================== Page header ====================== -->
+    <header class="page-head">
+      <div class="page-head-inner">
+        <h1>Research</h1>
+        <p>
+          Names in <strong>bold</strong> are mine; <span class="small">&dagger;</span> denotes equal contribution.
+          See <a href="https://scholar.google.com/citations?user=7Sex-LYAAAAJ&hl=en">Google Scholar</a> for the full list.
+        </p>
+        <svg class="brain page-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15.5 13a3.5 3.5 0 0 0-3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8"/><path d="M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1-7 0v-1.8"/>
+          <path d="M17.5 16a3.5 3.5 0 0 0 0-7h-.5"/><path d="M19 9.3v-2.8a3.5 3.5 0 0 0-7 0"/>
+          <path d="M6.5 16a3.5 3.5 0 0 1 0-7h.5"/><path d="M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10"/>
+        </svg>
+      </div>
+    </header>
 
+    <main>
       <!-- ==================== Journal Articles ==================== -->
       <section class="section pub-group">
         <h2 class="section-title">Peer-reviewed Journal Articles</h2>
@@ -163,8 +175,6 @@
           <p class="pub-title">Hierarchical representational transformations of working memory in brains and machines</p>
           <p class="pub-authors">Q. Yang, H. W. Han, <span class="me">B. Song</span>, J. Golomb, D. Rahnev, Y. Mohsenzadeh, H.-H. Li</p>
           <p class="pub-venue"><span class="badge conference">Conference</span> Cognitive Computational Neuroscience (CCN) 2026</p>
-          <div class="pub-links">
-          </div>
           <details class="abstract">
             <summary>Abstract</summary>
             <div class="abstract-body">
@@ -279,7 +289,7 @@
       <!-- ============== Coursework & Course Projects ============== -->
       <section class="section pub-group">
         <h2 class="section-title">Coursework &amp; Course Projects</h2>
-        <p class="muted" style="margin-bottom:1.4rem;">
+        <p class="intro-note muted">
           Graduate training in computational modeling, machine learning, and AI at NYU and Georgia Tech.
         </p>
 
@@ -330,7 +340,7 @@
           </details>
         </div>
 
-        <p class="course-note" style="margin-top:1.3rem;">
+        <p class="course-note">
           <strong>Other relevant graduate coursework:</strong>
           Machine Learning (New York University, Center for Data Science) ·
           Artificial Intelligence (Georgia Tech, School of Computer Science).
